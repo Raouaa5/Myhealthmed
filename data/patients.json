@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1764691241858,
+    "name": "Raouaa",
+    "age": 20,
+    "createdAt": "2025-12-02T16:00:41.858Z",
+    "prescriptions": [
+      {
+        "id": 1764692935989,
+        "medicationId": 1764691214345,
+        "medicationName": "paracetamol",
+        "startDate": "10.12",
+        "endDate": "17.12",
+        "notes": "obligatoire",
+        "assignedAt": "2025-12-02T16:28:55.989Z"
+      },
+      {
+        "id": 1764692937828,
+        "medicationId": 1764691214345,
+        "medicationName": "paracetamol",
+        "startDate": "10.12",
+        "endDate": "17.12",
+        "notes": "obligatoire",
+        "assignedAt": "2025-12-02T16:28:57.828Z"
+      }
+    ]
+  }
+]

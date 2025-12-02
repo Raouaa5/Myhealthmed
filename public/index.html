@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MyHealthMed — UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>💊 MyHealthMed</h1>
+      <p class="subtitle">Patients • Medications • Prescriptions (SOA)</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Add Medication</h2>
+        <input id="medName" placeholder="Medication name">
+        <input id="medDose" placeholder="Dose (e.g. 500mg)">
+        <input id="medTime" placeholder="Take at (e.g. 8:00 AM)">
+        <button id="btnAddMed">Add Medication</button>
+      </section>
+
+      <section class="card">
+        <h2>Add Patient</h2>
+        <input id="patName" placeholder="Patient name">
+        <input id="patAge" placeholder="Age">
+        <button id="btnAddPat">Add Patient</button>
+      </section>
+
+      <section class="card">
+        <h2>Assign Medication</h2>
+        <input id="assignPatientId" placeholder="Patient ID">
+        <input id="assignMedId" placeholder="Medication ID">
+        <input id="assignStart" placeholder="Start YYYY-MM-DD">
+        <input id="assignEnd" placeholder="End YYYY-MM-DD">
+        <input id="assignNotes" placeholder="Notes">
+        <button id="btnAssign">Assign</button>
+      </section>
+
+      <section class="card list-card">
+        <h2>Lists</h2>
+        <div class="lists">
+          <div>
+            <h3>Medications</h3>
+            <ul id="medList"></ul>
+          </div>
+          <div>
+            <h3>Patients</h3>
+            <ul id="patList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Patient Prescriptions</h2>
+        <input id="viewPatientId" placeholder="Patient ID">
+        <button id="btnViewPresc">View</button>
+        <pre id="out"></pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>MyHealthMed — Demo SOA JSON-RPC</p>
+    </footer>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

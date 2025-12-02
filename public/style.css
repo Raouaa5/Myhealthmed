@@ -1,0 +1,36 @@
+:root{--bg:linear-gradient(135deg,#fce1f3 0%,#e0f7ff 100%);--card:#fff}
+*{box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);padding:24px}
+.wrap{max-width:980px;margin:0 auto}
+header{text-align:center;margin-bottom:18px}
+h1{margin:0;font-size:32px;color:#4b2e83}
+.subtitle{color:#6b6b83;margin-top:6px}
+main{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.card input{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6e6f0}
+.card button{background:linear-gradient(90deg,#ff9a9e,#fad0c4);border:none;padding:10px 12px;border-radius:8px;color:#2b2141;cursor:pointer;font-weight:600}
+.list-card .lists{display:flex;gap:12px}
+.list-card ul{list-style:none;padding:0;margin:0}
+.list-card li{background:#fafafa;padding:8px;border-radius:8px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+pre#out{background:#f4f6ff;padding:12px;border-radius:8px;max-height:220px;overflow:auto}
+footer{text-align:center;margin-top:18px;color:#666}
+.prescriptions .presc-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 10px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.prescriptions .presc-card h4 {
+  margin: 0 0 6px;
+}
+
+.prescriptions .empty {
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  text-align: center;
+  color: #777;
+}
